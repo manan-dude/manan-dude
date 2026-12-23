@@ -1,4 +1,4 @@
-<a href="https://manan-dude.github.io/PortfolioBuild/"><img src="assets/hero.svg" width="100%" alt="Manan Jain, AI Software Engineer at York Solutions. Opens the portfolio." /></a>
+<a href="https://manan-dude.github.io/PortfolioBuild/"><img src="assets/hero.svg" width="100%" alt="Manan Jain, AI Software Engineer at York Solutions. A boy codes at a glowing desk while rain falls on a neon city. Opens the portfolio." /></a>
 
 <p align="center">
 <a href="https://github.com/manan-dude/Intelligent-Candidate-Discovery"><img src="assets/card-talentrank.svg" width="49%" alt="TalentRank: Finds the best 100 of 100,000 candidates in about 3 minutes. Offline. CPU only." /></a>
