@@ -1,0 +1,35 @@
+{
+  "name": "MANAN JAIN",
+  "headline": "AI SOFTWARE ENGINEER / YORK SOLUTIONS",
+  "roles": ["I build AI that ships, not just demos", "Agents that finish the job", "Retrieval that finds the right answer", "Knowledge graphs for messy data"],
+  "projects": [
+    { "id": "talentrank", "color": "cyan", "kind": "RANKING ENGINE", "title": "TalentRank", "text": ["Finds the best 100 of 100,000", "candidates in about 3 minutes.", "Offline. CPU only."], "tags": ["PYTHON", "RANKING", "OFFLINE"], "link": "https://github.com/manan-dude/Intelligent-Candidate-Discovery" },
+    { "id": "telecom", "color": "pink", "kind": "VOICE + TEXT AI", "title": "Telecom Copilot", "text": ["Engineers ask by text or voice.", "A tuned Qwen model answers from", "a knowledge graph and hybrid RAG."], "tags": ["LORA", "RAG", "GRAPH", "MCP"] },
+    { "id": "bi-agent", "color": "yellow", "kind": "DATA AGENT", "title": "BI Agent", "text": ["Plain English in. SQL, charts and", "live reasoning out, over more than", "32 million rows."], "tags": ["FASTAPI", "LANGCHAIN", "DUCKDB"], "link": "https://github.com/manan-dude/AI-hireathon" },
+    { "id": "truthtell", "color": "violet", "kind": "FACT CHECKER", "title": "TruthTell", "text": ["Detects misinformation in what", "you read, see and hear. Built for", "the National AI Hackathon."], "tags": ["LLM", "OCR", "WHISPER", "RAG"] },
+    { "id": "chroma-arena", "color": "pink", "kind": "3D BROWSER GAME", "title": "Chroma Arena", "text": ["Real-time third-person combat", "against six AI opponents, in", "about 160 kB. No install."], "tags": ["THREE.JS", "TYPESCRIPT"], "link": "https://mohalla-holi.vercel.app" },
+    { "id": "pledgedesk", "color": "cyan", "kind": "FINTECH", "title": "PledgeDesk", "text": ["Collateral lending for jewellers:", "pledged items, interest and", "settlements, in Hindi."], "tags": ["REACT", "SUPABASE"], "link": "https://girvi-ledger.vercel.app" }
+  ],
+  "career": [
+    ["2020 - 2024", ["B.Tech CSE", "AI and ML"], "JECRC University"],
+    ["MAY - JUL 2023", ["Data Science", "Intern"], "Celebal Technologies"],
+    ["JAN - JUL 2024", ["Software Dev", "Engineer Intern"], "JMAN Group"],
+    ["NOV 2024 - 2026", ["Systems", "Engineer"], "Tata Consultancy (TCS)"],
+    ["2026 - NOW", ["AI Software", "Engineer"], "York Solutions"]
+  ],
+  "honours": [
+    ["2", "RUNNER-UP", "Claude Impact Lab", "Nashik Kumbathon", "MUMBAI 2026", "pink"],
+    ["1", "WINNER", "National AI Hackathon", "Government of India", "DELHI 2025", "yellow"],
+    ["F", "FINALIST", "Global GenAI", "Google Cloud", "BANGALORE 2025", "cyan"],
+    ["1", "WINNER", "Document Cloud", "Adobe", "JAIPUR 2023", "yellow"]
+  ],
+  "stack": [
+    ["AI + AGENTS", "cyan", ["LangGraph", "LangChain", "CrewAI", "MCP", "RAG", "LoRA", "Hugging Face", "Ollama"]],
+    ["ENGINEERING", "pink", ["Python", "FastAPI", "Flask", "Node.js", "React", "TypeScript", "C++"]],
+    ["DATA", "violet", ["Neo4j", "Vector DBs", "MySQL", "MongoDB", "DuckDB", "Supabase"]],
+    ["CLOUD", "yellow", ["AWS", "Azure", "Google Cloud", "Docker", "Kubernetes"]]
+  ],
+  "quote": ["The best software isn't the one with the most code.", "It's the one people trust."],
+  "call": "HAVE A HARD PROBLEM AND MESSY DATA? CLICK TO REACH ME",
+  "titles": { "mohalla-holi": "Chroma Arena", "girvi-ledger": "PledgeDesk", "PortfolioBuild": "Portfolio", "Intelligent-Candidate-Discovery": "TalentRank", "AIAnalyst": "AI Analyst", "Gliner": "GLiNER Extraction", "Knowledge-Graph": "Telecom Knowledge Graph", "AI-hireathon": "Conversational BI Agent", "PapyrusNebulae": "Resume Builder" }
+}

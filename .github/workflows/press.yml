@@ -1,4 +1,4 @@
-name: Print the morning edition
+name: Refresh the profile
 
 on:
   schedule:
@@ -14,12 +14,12 @@ permissions:
 concurrency: press
 
 jobs:
-  print:
+  render:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python3 press/print.py
+      - run: python3 press/render.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Deliver
@@ -28,6 +28,6 @@ jobs:
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Morning edition, $(TZ=Asia/Kolkata date '+%-d %B %Y')"
+          git commit -m "Refresh profile, $(TZ=Asia/Kolkata date '+%-d %B %Y')"
           git pull --rebase origin main
           git push
