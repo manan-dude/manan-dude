@@ -6,6 +6,6 @@
   ],
   "press_card": [["ROLE", "AI Software Engineer"], ["DESK", "York Solutions"], ["BEAT", "Agents, RAG, graphs"]],
   "ticker": ["Runner-up, Claude India Impact Lab 2026", "Winner, National AI Hackathon 2025", "Finalist, Google Cloud Global GenAI 2025", "Winner, Adobe Document Cloud Hackathon 2023"],
-  "titles": { "mohalla-holi": "Mohalla Holi 3D", "girvi-ledger": "Girvi Ledger", "PortfolioBuild": "The Build Times, online edition", "Intelligent-Candidate-Discovery": "TalentRank", "AIAnalyst": "AI Analyst", "Gliner": "GLiNER entity extraction", "Knowledge-Graph": "Telecom knowledge graph", "AI-hireathon": "Conversational BI Agent", "PapyrusNebulae": "Résumé Builder" },
+  "titles": { "mohalla-holi": "Chroma Arena", "girvi-ledger": "PledgeDesk", "PortfolioBuild": "The Build Times Online", "Intelligent-Candidate-Discovery": "TalentRank", "AIAnalyst": "AI Analyst", "Gliner": "GLiNER Extraction", "Knowledge-Graph": "Telecom Knowledge Graph", "AI-hireathon": "Conversational BI Agent", "PapyrusNebulae": "Résumé Builder" },
   "hide": ["manan-dude"]
 }

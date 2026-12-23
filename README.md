@@ -1,10 +1,10 @@
-<a href="https://manan-dude.github.io/PortfolioBuild/"><img src="assets/front-page.svg" width="100%" alt="The Build Times: today's front page about Manan Jain, AI Software Engineer at York Solutions. Opens the full edition." /></a>
+<a href="https://manan-dude.github.io/PortfolioBuild/"><img src="assets/front-page.svg" width="100%" alt="The Build Times: tonight's neon front page about Manan Jain, AI Software Engineer at York Solutions. Opens the full edition." /></a>
 
 <p align="center"><b><a href="https://manan-dude.github.io/PortfolioBuild/">Read the full edition</a></b> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/manan-jain-dude/">Write to the editor</a></p>
 
 > *"The best software isn't the one with the most code. It's the one people trust."*
 
-## Inside this edition
+## `//` Inside this edition
 
 **[100,000 candidates, one laptop, three minutes](https://github.com/manan-dude/Intelligent-Candidate-Discovery)** · TalentRank<br>
 Finds the 100 best people for a job without a GPU, a network connection or an LLM call per candidate, and catches keyword stuffers and fabricated profiles on the way.
@@ -18,9 +18,13 @@ Turns questions into SQL, charts and streamed reasoning over more than 32 millio
 **Fact-checking what you read, see and hear** · TruthTell<br>
 Detects misinformation across text, images and speech with LLMs, OCR, Whisper and RAG.
 
-**Weekend supplement:** [a Holi water balloon battle in your browser](https://mohalla-holi.vercel.app) and [a Hindi ledger for small-town moneylenders](https://girvi-ledger.vercel.app)
+**[Real-time 3D combat, 160 kB, no install](https://mohalla-holi.vercel.app)** · Chroma Arena<br>
+A third-person browser game with six AI opponents, built with Three.js and TypeScript. [Source](https://github.com/manan-dude/mohalla-holi)
 
-## The career pages
+**[Collateral lending without the paper ledger](https://girvi-ledger.vercel.app)** · PledgeDesk<br>
+A mobile-first, Hindi-language system for jewellers and lenders that tracks pledged items, interest and settlements. React and Supabase. [Source](https://github.com/manan-dude/girvi-ledger)
+
+## `//` Career log
 
 | Period | Role | Company |
 |:--|:--|:--|
@@ -30,7 +34,7 @@ Detects misinformation across text, images and speech with LLMs, OCR, Whisper an
 | May – Jul 2023 | **Data Science Intern** | Celebal Technologies |
 | 2020 – 2024 | **B.Tech, Computer Science (AI and ML)** | JECRC University |
 
-## Honours
+## `//` Honours
 
 | Year | Result | Event |
 |:--|:--|:--|
@@ -39,7 +43,7 @@ Detects misinformation across text, images and speech with LLMs, OCR, Whisper an
 | 2025 | **Finalist** | Google Cloud Global GenAI, Bangalore |
 | 2023 | **Winner** | Adobe Document Cloud Hackathon, Jaipur: PDF résumé builder |
 
-## The toolkit
+## `//` Loadout
 
 | Area | Tools |
 |:--|:--|
@@ -48,7 +52,7 @@ Detects misinformation across text, images and speech with LLMs, OCR, Whisper an
 | **Engineering** | Python, FastAPI, Flask, Node.js, React |
 | **Cloud** | AWS, Azure, Google Cloud, Docker, Kubernetes |
 
-## Classifieds
+## `//` Classifieds
 
 **WANTED:** hard problems with messy data. **OFFERED:** agents that finish the job. **ALSO SEEKING:** good books and better science fiction. [Reply here](https://www.linkedin.com/in/manan-jain-dude/).
 
