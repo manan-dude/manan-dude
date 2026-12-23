@@ -1,127 +1,40 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:8B5CF6&height=220&section=header&text=Manan%20Jain&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Agentic%20Systems%20%7C%20RAG&descAlignY=58&descSize=18" />
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=600&lines=Building+Agentic+AI+Systems;RAG+%2B+Knowledge+Graphs+%2B+LLMs;LangGraph+%C2%B7+CrewAI+%C2%B7+FastAPI;National+Hackathon+Winner+%F0%9F%8F%86" />
-
-<br><br>
-
-<a href="https://manan-portfolio.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/manan-jain-31b99b1b6"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://instagram.com/manan_dude"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-
-</div>
-
-<br>
-
-## 👋 About Me
-
-Building production-grade AI systems powered by **LLMs, Knowledge Graphs, and Agentic Workflows**. Enthusiast of modern frameworks, sci-fi, and clean architecture.
-
-- 🤖 Multi-agent systems with **LangGraph**, **CrewAI**, and **MCP**
-- 🧠 RAG • Knowledge Graphs • Vector Databases
-- 📚 Fine-tuning open-source LLMs — **Qwen**, **Llama**
-- ⚡ FastAPI • Python • React • Node.js
-- ☁️ AWS • Azure • GCP
-- 🏆 Multiple national hackathon wins & finals
-
-<br>
-
-## 🧰 Tech Stack
+<img src="assets/hero.svg" width="100%" alt="Manan Jain, AI Engineer: agents, RAG and knowledge graphs" />
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,fastapi,react,nodejs,mongodb,mysql,aws,azure,gcp,docker,kubernetes,opencv&theme=dark" />
+<a href="https://manan-portfolio.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-0d1436?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/manan-jain-31b99b1b6"><img src="https://img.shields.io/badge/LinkedIn-0d1436?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://instagram.com/manan_dude"><img src="https://img.shields.io/badge/Instagram-0d1436?style=for-the-badge&logo=instagram&logoColor=38e1d6" alt="Instagram" /></a>
 </p>
 
-<p align="center">
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
-<img src="https://img.shields.io/badge/CrewAI-FF6B6B?style=flat-square" />
-<img src="https://img.shields.io/badge/MCP-000000?style=flat-square" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" />
-<img src="https://img.shields.io/badge/ChromaDB-4B0082?style=flat-square" />
-</p>
+I build AI systems that have to work outside the demo: agents that use tools, retrieval that finds the right answer, and knowledge graphs that make sense of messy data. By day I'm a Systems Engineer at Tata Consultancy Services. After hours I read, write, and ship things like a Holi water balloon game.
 
-<br>
+## 🛰️ Missions
 
-## 🚀 Featured Projects
+| Mission | What it does | Built with |
+|---|---|---|
+| **[TalentRank](https://github.com/manan-dude/Intelligent-Candidate-Discovery)** | Ranks the best 100 of 100,000 candidates for a job in about 3 minutes, offline, on a CPU. Catches keyword stuffers and fake profiles. | Python, hybrid ranking |
+| **Telecom Copilot** | AI copilot that helps telecom engineers find answers by text or voice. | LoRA-tuned Qwen, hybrid RAG, knowledge graph, MCP |
+| **[Conversational BI Agent](https://github.com/manan-dude/AI-hireathon)** | Ask a question in plain English and get SQL, charts and live reasoning over 32M+ rows. | FastAPI, LangChain, DuckDB, Qwen, React |
+| **[Mohalla Holi 3D](https://github.com/manan-dude/mohalla-holi)** · [play](https://mohalla-holi.vercel.app) | Third-person water balloon battle against six bots, in about 160 kB. | Three.js, TypeScript |
+| **[Girvi Ledger](https://github.com/manan-dude/girvi-ledger)** · [open](https://girvi-ledger.vercel.app) | Hindi, mobile-first loan ledger for jewellers and moneylenders. | React, Supabase, Tailwind |
 
-<table>
-<tr>
-<td width="50%">
+## 🪐 What I work with
 
-**🤖 Telecom Copilot**
-Production AI copilot for telecom engineers
-`LoRA-Qwen` `Hybrid RAG` `Knowledge Graph` `MCP` `Voice`
+<img src="assets/orbit.svg" width="100%" alt="Skills orbiting an LLM core: LangGraph, CrewAI, MCP, RAG, knowledge graphs, LoRA, Qwen, FastAPI, Python, PyTorch, React, Node.js, Docker, AWS and Azure" />
 
-</td>
-<td width="50%">
+## 🚀 Flight path
 
-**📰 TruthTell**
-AI-powered fake news detection
-`Gemini` `OCR` `Whisper` `RAG` `Explainable AI`
+<img src="assets/flight-path.svg" width="100%" alt="B.Tech in CSE (AI/ML) at JECRC University 2020 to 2024, Data Science Intern at Celebal Technologies 2023, SDE Intern at JMAN Group January to July 2024, Systems Engineer at Tata Consultancy Services since November 2024" />
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+At JMAN Group I helped build an employee management system that cut manual work by 60%.
 
-**📄 Resume Builder**
-Generate professional resumes on the fly
-`Adobe PDF API` `Express` `React`
+**🏆 Hackathons:** Adobe Document Cloud Hackathon 2023 · ICEA Hackathon, Top 25
 
-</td>
-<td width="50%">
+## 🌌 Off duty
 
-**🔍 QueryFusion**
-Chrome extension — search multiple AI providers at once
-`Gemini` `Ollama` `Google` `YouTube`
+- 📚 **Reading:** a lot of books
+- 🎬 **Watching:** science fiction films
+- ✍️ **Writing:** some literature of my own
+- 🎧 **Listening:** early-morning songs before the first commit
 
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**📊 ETMS**
-Employee Training Management System
-`MERN` `Snowflake` `ML` `Power BI`
-
-</td>
-<td width="50%">
-
-**🧠 Neural-Networks**
-Notebooks exploring neural net fundamentals
-`Jupyter` `Python`
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## 📈 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=manan-dude&show_icons=true&theme=dracula&hide_border=true&count_private=true" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manan-dude&layout=compact&theme=dracula&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com/?user=manan-dude&theme=dracula&hide_border=true" />
-</p>
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=manan-dude&label=Profile%20views&color=6366F1&style=flat-square" />
-</p>
-
-<br>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:6366F1&height=100&section=footer" />
-
-</div>
+<a href="https://www.linkedin.com/in/manan-jain-31b99b1b6"><img src="assets/warp.svg" width="100%" alt="Next stop: something we build together. Message me on LinkedIn." /></a>
