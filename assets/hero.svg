@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="Manan Jain, AI Engineer: agents, RAG and knowledge graphs"><title>Manan Jain, AI Engineer: agents, RAG and knowledge graphs</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="Manan Jain, AI Software Engineer at York Solutions"><title>Manan Jain, AI Software Engineer at York Solutions</title>
 <style>.tw{animation:tw 4s ease-in-out infinite}@keyframes tw{50%{opacity:.1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}.r{opacity:0;animation:r 14.0s infinite}@keyframes r{0%{opacity:0;transform:translateY(10px)}3%,22%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-10px)}}
 .cur{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
@@ -16,8 +16,8 @@
 <g stroke="#38e1d6" fill="none" stroke-width="2" opacity=".8"><path d="M28 62v-34h34M1138 28h34v34M28 368v34h34M1172 368v34h-34"/></g>
 <g font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="17" fill="#38e1d6"><text x="72" y="82">MISSION CONTROL / CREW FILE 001</text></g>
 <text x="68" y="190" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="92" font-weight="800" fill="#ffffff" letter-spacing="-2">Manan Jain</text>
-<text x="72" y="240" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="600" fill="#b9c8ff">AI Engineer · Agents, RAG and Knowledge Graphs</text>
+<text x="72" y="240" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="600" fill="#b9c8ff">AI Software Engineer at York Solutions</text>
 <g font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="22" fill="#ffd58a"><text x="72" y="306" fill="#38e1d6">&gt;</text><text x="98" y="306" class="r r0" style="animation-delay:0.0s">Agentic AI systems that finish the job</text><text x="98" y="306" class="r r1" style="animation-delay:3.5s">RAG that reads fit, not just keywords</text><text x="98" y="306" class="r r2" style="animation-delay:7.0s">Knowledge graphs for messy real-world data</text><text x="98" y="306" class="r r3" style="animation-delay:10.5s">Open-source LLMs, tuned and shipped</text><rect class="cur" x="72" y="326" width="13" height="4" fill="#ffd58a"/></g>
-<g font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="16" fill="#8fa3e0"><text x="72" y="376">BASE  Rajasthan, India</text><text x="330" y="376">NOW  building agentic systems</text></g>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="16" fill="#8fa3e0"><text x="72" y="376">BASE  Rajasthan, India</text><text x="330" y="376">NOW  building agents, RAG and knowledge graphs</text></g>
 <g><g><path d="M-26 0l-26 -5 8 5 -8 5z" fill="#ffb454"><animate attributeName="opacity" values="1;.35;.9;.5;1" dur=".35s" repeatCount="indefinite"/></path>
 <path d="M-26 -5h30q18 1 26 5q-8 4-26 5h-30z" fill="#e8f1ff"/><path d="M-22 -5l-8 -13h10l18 13zM-22 5l-8 13h10l18-13z" fill="#5b7cfa"/><path d="M8 -4q9 1 13 4h-13z" fill="#38e1d6"/></g><animateMotion dur="13s" repeatCount="indefinite" rotate="auto" path="M-80 405H520C800 405 1000 90 1290 30"/></g></g></svg>
