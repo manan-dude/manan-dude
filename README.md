@@ -1,15 +1,26 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-  <img src="assets/header-light.svg" width="100%" alt="Manan Jain, AI Software Engineer at York Solutions" />
-</picture>
+<a href="https://manan-dude.github.io/PortfolioBuild/"><img src="assets/front-page.svg" width="100%" alt="The Build Times: today's front page about Manan Jain, AI Software Engineer at York Solutions. Opens the full edition." /></a>
 
-I build AI systems that hold up outside the demo: agents that use tools reliably, retrieval that finds the right answer, and knowledge graphs that make sense of messy data.
+<p align="center"><b><a href="https://manan-dude.github.io/PortfolioBuild/">Read the full edition</a></b> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/manan-jain-dude/">Write to the editor</a></p>
 
-> The best software isn't the one with the most code. It's the one people trust.
+> *"The best software isn't the one with the most code. It's the one people trust."*
 
-[Portfolio](https://manan-dude.github.io/PortfolioBuild/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/manan-jain-dude/)
+## Inside this edition
 
-## Career
+**[100,000 candidates, one laptop, three minutes](https://github.com/manan-dude/Intelligent-Candidate-Discovery)** · TalentRank<br>
+Finds the 100 best people for a job without a GPU, a network connection or an LLM call per candidate, and catches keyword stuffers and fabricated profiles on the way.
+
+**The copilot that speaks telecom** · Telecom Copilot<br>
+Engineers ask by text or voice. A LoRA-tuned Qwen model answers using hybrid RAG, a knowledge graph and MCP tools.
+
+**[Ask your database in plain English](https://github.com/manan-dude/AI-hireathon)** · Conversational BI Agent<br>
+Turns questions into SQL, charts and streamed reasoning over more than 32 million rows. FastAPI, LangChain, DuckDB and React.
+
+**Fact-checking what you read, see and hear** · TruthTell<br>
+Detects misinformation across text, images and speech with LLMs, OCR, Whisper and RAG.
+
+**Weekend supplement:** [a Holi water balloon battle in your browser](https://mohalla-holi.vercel.app) and [a Hindi ledger for small-town moneylenders](https://girvi-ledger.vercel.app)
+
+## The career pages
 
 | Period | Role | Company |
 |:--|:--|:--|
@@ -19,25 +30,7 @@ I build AI systems that hold up outside the demo: agents that use tools reliably
 | May – Jul 2023 | **Data Science Intern** | Celebal Technologies |
 | 2020 – 2024 | **B.Tech, Computer Science (AI and ML)** | JECRC University |
 
-## Selected work
-
-**[TalentRank](https://github.com/manan-dude/Intelligent-Candidate-Discovery)**<br>
-Ranks the best 100 of 100,000 candidates for a role in about three minutes, offline and on a CPU, while filtering out keyword stuffing and fabricated profiles.<br>
-<sub>Python</sub>
-
-**Telecom Copilot**<br>
-An assistant that helps telecom engineers find answers by text or voice.<br>
-<sub>LoRA-tuned Qwen · Hybrid RAG · Knowledge graph · MCP</sub>
-
-**[Conversational BI Agent](https://github.com/manan-dude/AI-hireathon)**<br>
-Turns plain-English questions into SQL, charts and streamed reasoning over more than 32 million rows.<br>
-<sub>FastAPI · LangChain · DuckDB · Qwen · React</sub>
-
-**TruthTell**<br>
-Detects misinformation across text, images and speech.<br>
-<sub>LLMs · OCR · Whisper · RAG</sub>
-
-## Recognition
+## Honours
 
 | Year | Result | Event |
 |:--|:--|:--|
@@ -46,7 +39,7 @@ Detects misinformation across text, images and speech.<br>
 | 2025 | **Finalist** | Google Cloud Global GenAI, Bangalore |
 | 2023 | **Winner** | Adobe Document Cloud Hackathon, Jaipur: PDF résumé builder |
 
-## Expertise
+## The toolkit
 
 | Area | Tools |
 |:--|:--|
@@ -55,4 +48,10 @@ Detects misinformation across text, images and speech.<br>
 | **Engineering** | Python, FastAPI, Flask, Node.js, React |
 | **Cloud** | AWS, Azure, Google Cloud, Docker, Kubernetes |
 
-Outside work, I read widely, watch science fiction and write.
+## Classifieds
+
+**WANTED:** hard problems with messy data. **OFFERED:** agents that finish the job. **ALSO SEEKING:** good books and better science fiction. [Reply here](https://www.linkedin.com/in/manan-jain-dude/).
+
+---
+
+<sub><b>How this page is printed:</b> every morning a <a href=".github/workflows/press.yml">GitHub Action</a> runs <a href="press/print.py">one Python script with no dependencies</a>. It reads my latest repositories, typesets the front page as a single SVG and delivers it before breakfast.</sub>

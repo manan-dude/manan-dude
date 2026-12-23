@@ -1,0 +1,11 @@
+{
+  "stories": [
+    { "tag": "BREAKING NEWS", "headline": ["From ideas", "to production"], "deck": ["Manan Jain builds AI that ships: agents,", "retrieval and knowledge graphs. Now an AI", "Software Engineer at York Solutions."] },
+    { "tag": "TECHNOLOGY", "headline": ["100,000 résumés.", "Three minutes."], "deck": ["TalentRank finds the best 100 candidates", "for a job, offline and on an ordinary CPU.", "No GPU. No LLM call per candidate."] },
+    { "tag": "NATIONAL", "headline": ["TruthTell takes on", "fake news"], "deck": ["Built for the National AI Hackathon, it checks", "text, images and speech for misinformation", "using LLMs, OCR and speech recognition."] }
+  ],
+  "press_card": [["ROLE", "AI Software Engineer"], ["DESK", "York Solutions"], ["BEAT", "Agents, RAG, graphs"]],
+  "ticker": ["Runner-up, Claude India Impact Lab 2026", "Winner, National AI Hackathon 2025", "Finalist, Google Cloud Global GenAI 2025", "Winner, Adobe Document Cloud Hackathon 2023"],
+  "titles": { "mohalla-holi": "Mohalla Holi 3D", "girvi-ledger": "Girvi Ledger", "PortfolioBuild": "The Build Times, online edition", "Intelligent-Candidate-Discovery": "TalentRank", "AIAnalyst": "AI Analyst", "Gliner": "GLiNER entity extraction", "Knowledge-Graph": "Telecom knowledge graph", "AI-hireathon": "Conversational BI Agent", "PapyrusNebulae": "Résumé Builder" },
+  "hide": ["manan-dude"]
+}

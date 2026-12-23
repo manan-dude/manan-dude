@@ -1,0 +1,2 @@
+Cormorant Garamond, IBM Plex Serif and Inter are used under the SIL Open Font License 1.1
+(https://openfontlicense.org). The files here are subsets with basic Latin characters.
